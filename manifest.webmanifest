@@ -1,0 +1,17 @@
+{
+  "name": "Inventory Gerai ARFA",
+  "short_name": "Gerai ARFA",
+  "description": "Aplikasi internal ARFA Barbershop: aset tetap, barang operasional, dan laporan gerai.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#007c7f",
+  "lang": "id",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
