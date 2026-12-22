@@ -7,6 +7,7 @@
 <meta name="description" content="Aplikasi internal ARFA Barbershop: aset tetap, barang operasional, dan laporan gerai.">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#007c7f">
+<meta name="color-scheme" content="only light">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
@@ -16,6 +17,7 @@
 <meta name="apple-mobile-web-app-title" content="Gerai ARFA">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <style>
+  :root { color-scheme: only light; }
   html, body { margin: 0; height: 100%; background: #ffffff; }
   body { font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #0c2a2b; }
   #app { position: fixed; inset: 0; width: 100%; height: 100%; border: 0; display: block; background: #ebf5f5; }
@@ -34,7 +36,10 @@
 </style>
 </head>
 <body>
-<iframe id="app" title="Inventory Gerai ARFA" allow="clipboard-write" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<!-- credentialless: aplikasi dibuka TANPA cookie/login Google browser, supaya tidak error
+     "Sorry, unable to open the file at this time" bila Chrome login ke lebih dari satu akun Google.
+     Akibatnya login PIN tidak tersimpan setelah aplikasi ditutup. -->
+<iframe id="app" credentialless title="Inventory Gerai ARFA" allow="clipboard-write" referrerpolicy="strict-origin-when-cross-origin"></iframe>
 
 <div id="splash" role="status" aria-live="polite">
   <div class="box">
